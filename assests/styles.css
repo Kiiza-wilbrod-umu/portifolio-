@@ -1,0 +1,86 @@
+body{
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+.hero {
+height:100vh;
+background:linear-gradient(to right,#0d6efd,#6f42c1);
+color:white;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+
+h2 {
+    font-weight: bold;
+}
+
+.card {
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.nav-link.active{
+border-bottom:3px solid #ffc107;
+}
+.navbar{
+background:linear-gradient(to right,#0d6efd,#6f42c1);
+transition:0.4s;
+}
+.nav-link{
+color:white!important;
+}
+.project-card{
+border:none;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+.project-card:hover{
+transform:translateY(-10px);
+}
+
+footer{
+background:linear-gradient(to right,#0d6efd,#6f42c1);
+color:white;
+padding:15px;
+}
+/* CONTACT FORM */
+#contact{
+background:#f8f9fa;
+}
+
+#contact form{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+#contact input,
+#contact textarea{
+border-radius:8px;
+padding:10px;
+border:1px solid #ddd;
+}
+
+#contact input:focus,
+#contact textarea:focus{
+border-color:#0d6efd;
+box-shadow:0 0 5px rgba(13,110,253,0.3);
+}
+
+#contact button{
+border-radius:25px;
+padding:10px 30px;
+font-weight:500;
+transition:0.3s;
+}
+
+#contact button:hover{
+background:#084298;
+}
